@@ -1,0 +1,20 @@
+# 个人配置(含账号/目标信息) - 切勿提交
+config.yaml
+
+# 运行产物
+logs/
+ui_dumps/
+*.log
+*.png
+*.uix
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# 系统
+.DS_Store
+Thumbs.db

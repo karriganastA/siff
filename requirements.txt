@@ -1,0 +1,7 @@
+# 上影节淘票票抢票脚本依赖
+# 安装: pip install -r requirements.txt
+
+Appium-Python-Client>=4.0.0   # Appium 客户端(自动带 selenium)
+selenium>=4.20.0              # WebDriver 基础
+requests>=2.31.0             # 服务器时间对齐 / HTTP
+PyYAML>=6.0                  # 读取 config.yaml
